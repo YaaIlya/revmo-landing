@@ -1,0 +1,97 @@
+.footer {
+  background: transparent;
+  backdrop-filter: none;
+}
+
+.container {
+  max-width: 75rem;
+  margin: 0 var(--section-spacing) var(--section-spacing) var(--section-spacing);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-lg);
+}
+
+.logo {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+.logoImage {
+  width: 12.4375rem;
+  height: 3.75rem;
+  border-radius: 2.25rem;
+  background: var(--color-white);
+}
+
+.socialIcons {
+  display: flex;
+  gap: 0.75rem;
+  
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  background: var(--color-white);
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.socialLink:hover {
+  transform: translateY(-0.125rem);
+  background: var(--color-primary);
+}
+
+.socialLink img {
+  filter: grayscale(100%);
+  transition: filter 0.3s ease;
+}
+
+.socialLink:hover img {
+  filter: none;
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 100%;
+  }
+}
+
+@media (min-width: 2560px) {
+  .logoImage {
+    width: 13.75rem;
+    height: 4.125rem;
+  }
+
+  .socialLink {
+    width: 3.375rem;
+    height: 3.375rem;
+  }
+
+  .socialLink img {
+    width: 1.625rem;
+    height: 1.625rem;
+  }
+}
+
+@media (min-width: 3840px) {
+  .logoImage {
+    width: 15rem;
+    height: 4.5rem;
+  }
+
+  .socialLink {
+    width: 3.75rem;
+    height: 3.75rem;
+  }
+
+  .socialLink img {
+    width: 1.875rem;
+    height: 1.875rem;
+  }
+}

@@ -1,0 +1,179 @@
+.reviews {
+  padding: var(--section-spacing);
+  background: var(--color-white);
+  min-height: 100vh;   
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+}
+
+.title {
+  text-align: center;
+  font-family: var(--font-family-primary);
+  font-size: 2.25rem;
+  margin-bottom: 1.125rem;
+}
+
+.heading {
+  position: relative;
+  text-align: center;
+  padding: 3rem;
+}
+
+.wordWrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.feedbackImg {
+  position: absolute;
+  top: -100%; 
+  left: 0;    
+  transform: translateX(10%);
+  pointer-events: none;
+}
+
+.subtitle {
+  text-align: center;
+  font-family: var(--font-family-primary);
+  font-size: 1.125rem;
+  color: var(--color-text-light);
+}
+
+.slider {
+  overflow: visible;
+  margin-top: var(--page-padding);
+}
+
+.card {
+  width: 420px;
+  border-radius: 2.25rem;
+  background: var(--color-background);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-0.125rem);
+}
+
+.card1 {
+  margin-top: 0;
+}
+
+.card2 {
+  margin-top: 1.5rem;
+}
+
+.card3 {
+  margin-top: 3rem;
+}
+
+.card4 {
+  margin-top: 4.5rem;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.avatar {
+  border-radius: 50%;
+}
+
+.name {
+  font-weight: 600;
+}
+
+.date {
+  margin-left: auto;
+  font-size: 0.875rem;
+  color: #666;
+}
+
+.icon {
+  margin-left: 0.5rem;
+}
+
+.commentBox {
+  background: var(--color-white);
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  margin-top: 1.125rem;
+  flex: 1;
+}
+
+.text {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.scrollBar {
+  position: relative;
+  height: 0.25rem;
+  background: #ddd;
+  margin-top: 1.5rem;
+  border-radius: 0.125rem;
+}
+
+.scrollActive {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: var(--color-primary);
+  border-radius: 0.125rem;
+  transition: left 0.3s ease;
+}
+
+
+@media (min-width: 744px) and (max-width: 1200px) {
+  .reviews {
+    padding: var(--section-spacing);
+    background: var(--color-white);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .heading{
+    margin-top: auto;
+  }
+
+  .container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .slider {
+    margin-top: auto;
+    overflow: visible;
+    margin-bottom: 1rem;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
+  .card1, .card2, .card3, .card4 {
+    margin-top: 1rem;
+  }
+
+  .scrollBar {
+    align-self: center; 
+    width: 80%; 
+    max-width: 420px;
+  }
+}
